@@ -11,14 +11,11 @@
 
     <PropertyGroup>
       <AssemblyOriginatorKeySeed Condition="'$(AssemblyOriginatorKeySeed)' == ''"
-        >$(PackageId)</AssemblyOriginatorKeySeed
-      >
+        >$(PackageId)</AssemblyOriginatorKeySeed>
       <AssemblyOriginatorKeySeed Condition="'$(AssemblyOriginatorKeySeed)' == ''"
-        >$(AssemblyName)</AssemblyOriginatorKeySeed
-      >
+        >$(AssemblyName)</AssemblyOriginatorKeySeed>
       <AssemblyOriginatorKeySeed Condition="'$(AssemblyOriginatorKeySeed)' == ''"
-        >$(MSBuildProjectName)</AssemblyOriginatorKeySeed
-      >
+        >$(MSBuildProjectName)</AssemblyOriginatorKeySeed>
     </PropertyGroup>
 
     <StrongNameTask
