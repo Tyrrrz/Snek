@@ -3,13 +3,12 @@ using System.IO;
 using System.Security.Cryptography;
 using AwesomeAssertions;
 using PowerKit;
-using Xunit;
 
 namespace Snek.Tests;
 
 public class GeneralSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_run_the_build_and_get_a_key_pair_file()
     {
         // Arrange
